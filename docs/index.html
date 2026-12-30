@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f6fa">
+  <meta name="description" content="海航破穹，商品期权市场风险研究工作台。体验 SVI 曲面、分级预警、图谱复核与历史策略回测。">
+  <title>海航破穹 · 期权波动率智能风控</title>
+  <link rel="stylesheet" href="showcase.css">
+  <script src="showcase.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="top">
+    <div class="top-inner">
+      <a href="./" class="brand" aria-label="海航破穹，展示首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><strong>海航破穹</strong><small>VOLATILITY RISK DESK</small></span>
+      </a>
+      <nav aria-label="展示导航">
+        <a class="current" href="./">项目介绍</a>
+        <a href="#samples">演示样本</a>
+      </nav>
+      <a class="button primary top-cta" href="overview/">进入工作台 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> 商品期权 · 市场风险管理</p>
+        <h1 id="headline">从波动率曲面，<br>到<span>可追溯的预警。</span></h1>
+        <p class="intro">从商品期权的波动率曲面识别风险，沿着知识图谱追溯预警证据，并在历史回放中验证策略。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="overview/">进入工作台 Demo <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#samples">选择演示样本 <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="demo-note"><i></i> 浏览器内演示 · 使用固定样例</p>
+      </div>
+      <figure class="surface">
+        <div class="surface-head">
+          <div><p>AU 黄金期权</p><h2>隐含波动率曲面</h2></div>
+          <span class="surface-badge">合成样本</span>
+        </div>
+        <div class="chart-wrap"><canvas id="surface-plot" role="img" aria-label="合成黄金期权隐含波动率曲面。行权价相对远期价格偏离越大，样本隐含波动率越高。"></canvas></div>
+        <figcaption>
+          <span><i></i> SVI 样例曲面</span>
+          <span>对数价内程度 × 到期时间 × 隐含波动率</span>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="samples" id="samples" aria-labelledby="samples-title">
+      <header class="section-head">
+        <div><p class="eyebrow"><span></span> 工作台演示</p><h2 id="samples-title">沿预警流程体验工作台</h2></div>
+        <p>任选一个样本，直接打开工作台对应模块。</p>
+      </header>
+      <div class="sample-grid">
+        <a class="sample" href="svi-workbench/">
+          <div class="sample-top"><span class="sample-type">风险识别</span><span class="sample-arrow" aria-hidden="true">↗</span></div>
+          <h3>SVI 曲面与分级预警</h3>
+          <p>载入 AU 黄金期权样本，查看曲面诊断、Greeks 与 0–3 级预警。</p>
+          <span class="sample-action">打开曲面样本</span>
+        </a>
+        <a class="sample" href="risk-review/?product=sc">
+          <div class="sample-top"><span class="sample-type">证据复核</span><span class="sample-arrow" aria-hidden="true">↗</span></div>
+          <h3>知识图谱与 Laya 复核</h3>
+          <p>沿 SC 原油预警追溯市场异常、风险敞口与核查事项，查看样例第二意见。</p>
+          <span class="sample-action">查看预警证据</span>
+        </a>
+        <a class="sample" href="adaptive-warning/?product=sc">
+          <div class="sample-top"><span class="sample-type">策略验证</span><span class="sample-arrow" aria-hidden="true">↗</span></div>
+          <h3>LiteFormer + SAC 回测</h3>
+          <p>回放历史样例，对照自适应策略与固定规则的预警覆盖和提前量。</p>
+          <span class="sample-action">回放策略样本</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><strong>海航破穹</strong><span>中国研究生金融科技创新大赛 · 项目展示</span></footer>
+</body>
+</html>

@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CCLQi3P7-mra8d99794deb-cachefix20261118.js";import{t}from"./PageContent-DqyQ88m6-mra8d99794deb-cachefix20261118.js";var n=e();function r(e){return(0,n.jsx)(t,{...e,page:`operational-records`})}export{r as default};

@@ -1,0 +1,33 @@
+.demo-site-label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 3px 7px;
+  border: 1px solid #b8dedb;
+  border-radius: 999px;
+  background: #ecf7f6;
+  color: #116c73;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.demo-site-label:hover, .demo-site-label:focus-visible {
+  background: #d7eeeb;
+  text-decoration: underline;
+}
+
+.demo-portfolio-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.demo-portfolio-controls > span {
+  color: #526c7e;
+  font-size: 12px;
+}

@@ -1,0 +1,1 @@
+import{n as e}from"./jsx-runtime-CCLQi3P7-mra8d99794deb-cachefix20261118.js";var t=e(`ArrowRight`,[[`path`,{d:`M5 12h14`,key:`1ays0h`}],[`path`,{d:`m12 5 7 7-7 7`,key:`xquz4c`}]]);export{t};
